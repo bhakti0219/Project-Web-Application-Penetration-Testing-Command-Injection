@@ -1,7 +1,10 @@
-# Project-Web-Application-Penetration-Testing-Command-Injection
+# Project-Web-Application-Penetration-Testing-Command-Injection Using DVWA
 
 ## 1. Project overview
-Project title: Web Application Penetration Testing – Command Injection Using DVWA
+
+This project is about learning web application security using DVWA (Damn Vulnerable Web Application).In this lab, we will practice Command Injection attacks and understand how attackers can run unauthorized commands on a server.We will test different security levels in DVWA, from Low to Impossible, to understand how vulnerabilities work and how to prevent them.
+
+Goal: To learn about Command Injection, identify website vulnerabilities, and understand basic security techniques.
 
 ### Objective : 
 Identify and understand how an attacker could execute unauthorized operating-system commands through an insecure web application.
