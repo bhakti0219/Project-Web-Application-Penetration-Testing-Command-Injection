@@ -33,16 +33,21 @@ In this step, we will,
 
 <img width="798" height="437" alt="image" src="https://github.com/user-attachments/assets/03bb6d5c-511c-42e0-a5bc-c8ef2834fe04" />
 
+
 <img width="1363" height="519" alt="image" src="https://github.com/user-attachments/assets/66c76921-6897-45df-9d8a-c62f48753ba3" />
 
+
 <img width="1362" height="524" alt="image" src="https://github.com/user-attachments/assets/b16a9eae-ff51-4e94-af41-b3b872fec481" />
+
 
 ## Step 2 : Launch DVWA on Low-Level Command Injection
 Identify and exploit a low-level command injection vulnerability.
 
 <img width="592" height="456" alt="image" src="https://github.com/user-attachments/assets/f255a524-ed5c-4789-a1c8-3ce9963a4726" />
 
+
 <img width="600" height="458" alt="image" src="https://github.com/user-attachments/assets/b6f80dcb-4f1b-4825-a2aa-3151a2df3076" />
+
 
 
 A) Test a Valid IP Address:
@@ -51,11 +56,13 @@ Input http://192.168../ and submit the form. Observe the response from the appli
 
 <img width="599" height="450" alt="image" src="https://github.com/user-attachments/assets/a854a207-302f-4024-bc14-c379a1e4ed7a" />
 
+
 B) Inject a Malicious Command:
 
 Now, use the following payload: target_ip ; whoami ; cat /etc/passwd
 
 <img width="646" height="456" alt="image" src="https://github.com/user-attachments/assets/be7ab355-3afd-433e-98f3-32827ada81bf" />
+
 
 C) Review and Impact What information was returned? Discuss the implications of this vulnerability.
 
@@ -67,11 +74,13 @@ B) Set the security level to medium
 
 <img width="603" height="449" alt="image" src="https://github.com/user-attachments/assets/9aef9b5a-8638-4fe7-9fab-f40e1ef2e694" />
 
+
 C) Bypass Input Restrictions:
 
 Use the following payload: target_ip | whoami Submit the form and observe the result.
 
 <img width="604" height="453" alt="image" src="https://github.com/user-attachments/assets/012ec93c-4e2e-4032-b6bd-75e8ef7a52df" />
+
 
 D) Review and Impact How did you bypass the input restrictions? What does this say about the security of the application?
 
@@ -83,11 +92,13 @@ B) Set the security level to HIGH
 
 <img width="602" height="454" alt="image" src="https://github.com/user-attachments/assets/09bf1c49-5b5a-4b8a-abe3-63466557ae59" />
 
+
 C) Bypass Input Restrictions: Use a Different Payload:
 
 Test the following command: target_ip | whoami Submit and check the response.
 
 <img width="602" height="453" alt="image" src="https://github.com/user-attachments/assets/d315bc35-ad97-4f90-b6b3-532f975112de" />
+
 
 D) Review and Impact Did this command execute successfully? Explain why or why not, considering the input sanitization in place.
 
