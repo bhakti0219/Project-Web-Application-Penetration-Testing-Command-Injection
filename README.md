@@ -16,23 +16,26 @@ Identify and understand how an attacker could execute unauthorized operating-sys
 | Burp Suit | Intercept HTTP request |
 | Firefox | Access DVWA |
 
-## 2. Project architecture
+## Lab Architecture
 
-#### - Kali Linux
+This diagram shows how the Kali Linux machine connects to Burp Suite, DVWA, and the local Linux environment during penetration testing.
 
-Penetration testing machine
+```mermaid
+flowchart TD
+    A["Kali Linux<br/>Penetration testing machine"]
+    B["Burp Suite / Firefox<br/>HTTP request and response testing"]
+    C["DVWA Web Application<br/>Command Injection vulnerability lab"]
+    D["Local Linux Environment<br/>Controlled command execution"]
 
-#### - Burp Suite / Firefox
+    A --> B
+    B --> C
+    C --> D
 
-HTTP request and response testing
-
-#### - DVWA Web Application
-
-Command Injection vulnerability lab
-
-#### - Local Linux Environment
-
-Controlled command execution
+    style A fill:#101827,stroke:#334155,color:#ffffff
+    style B fill:#002b1c,stroke:#166534,color:#ffffff
+    style C fill:#332000,stroke:#a16207,color:#ffffff
+    style D fill:#190d2d,stroke:#6b21a8,color:#ffffff
+```
 
 
 ## Step 1 : Setup Metasploit and DVWA
