@@ -102,3 +102,31 @@ C) Bypass Input Restrictions: Use a Different Payload:
 Test the following command: target_ip | whoami Submit and check the response.
 
 <img width="602" height="453" alt="image" src="https://github.com/user-attachments/assets/d315bc35-ad97-4f90-b6b3-532f975112de" />
+
+D) Review and Impact Did this command execute successfully? Explain why or why not, considering the input sanitization in place.
+
+## LAB REPORT
+
+Exercise 1 (Low Security):
+
+What you saw: The server blindly ran whatever you typed without checking anything.
+
+Why it matters: It proves that zero security lets anyone take over the app instantly.
+
+Exercise 2 (Medium Security):
+
+What you saw: The app tried to block certain words or characters, but you found a loophole to make it work anyway.
+
+Why it matters: It shows that blocking a few "bad words" (blacklisting) isn't enough to stop a clever attacker.
+
+Exercise 3 (High Security):
+
+What you saw: The app used much tighter rules, forcing you to use advanced tricks or alternative commands to bypass them.
+
+Why it matters: It proves that even strict filters can fail if the app is still trying to clean dirty input instead of avoiding system commands altogether.
+
+## Conclusion
+
+This project demonstrates the importance of protecting web applications against OS Command Injection. Testing different security levels helps understand the impact of insecure input handling and the importance of secure coding practices.
+Take note of the importance of input validation and sanitization to secure applications against such attacks.
+
