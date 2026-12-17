@@ -34,41 +34,18 @@ Command Injection vulnerability lab
 
 Controlled command execution
 
-## 3. Install and configure DVWA
-The recommended method is Docker because it installs DVWA and its database together.
 
-### Step 1: Open Kali Linux terminal.
+## Step 1 : Setup Metasploit and DVWA
 
-#### Update packages:
-sudo apt update
+Before strting penetration testing, we need to set up our lab environment.
 
-### Step 2: Install Git and Docker.
-sudo apt install git docker.io docker-compose-v2 -y
+In this step, we will,
 
-### Step 3: Start Docker.
-sudo systemctl enable --now docker
+* Install and prepare Metasploit.
+* Set up DVWA.
+* Open DVWA in a web browser.
 
-Check Docker:
-docker --version
-docker compose version
+<img width="798" height="437" alt="image" src="https://github.com/user-attachments/assets/03bb6d5c-511c-42e0-a5bc-c8ef2834fe04" />
 
-### Step 4: Download DVWA.
-git clone https://github.com/digininja/DVWA.git
 
-### Step 5: Open the DVWA directory.
-cd DVWA
 
-### Step 6: Start DVWA.
-sudo docker compose up -d
-
-Wait for the containers to start.
-
-Check:
-sudo docker compose ps
-
-### Step 7: Open Firefox.
-
-Enter:
-http://localhost:4280
-
-You should see the DVWA login page.
